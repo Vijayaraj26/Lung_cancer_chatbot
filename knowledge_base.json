@@ -1,0 +1,167 @@
+{
+  "disclaimer": "Decision-support / education only. Not a diagnosis or prescription. Confirm with a lung specialist (biopsy, PET-CT, molecular tests).",
+  "survival_5yr_pct": {
+    "I": [
+      60,
+      80
+    ],
+    "II": [
+      35,
+      55
+    ],
+    "III": [
+      15,
+      35
+    ],
+    "IV": [
+      5,
+      10
+    ],
+    "none": null,
+    "unknown": null
+  },
+  "phases": {
+    "I": [
+      [
+        "Diagnosis & staging (biopsy, PET-CT, molecular tests)",
+        0.5,
+        1.5
+      ],
+      [
+        "Surgery (lobectomy) or SBRT radiation",
+        2.0,
+        5.0
+      ],
+      [
+        "Follow-up scans (first year)",
+        0.3,
+        0.8
+      ]
+    ],
+    "II": [
+      [
+        "Diagnosis & staging (biopsy, PET-CT, molecular tests)",
+        0.5,
+        1.5
+      ],
+      [
+        "Surgery",
+        2.5,
+        6.0
+      ],
+      [
+        "Adjuvant chemo / targeted / immunotherapy",
+        3.0,
+        10.0
+      ],
+      [
+        "Follow-up scans (first year)",
+        0.3,
+        0.8
+      ]
+    ],
+    "III": [
+      [
+        "Diagnosis & staging (biopsy, PET-CT, molecular tests)",
+        0.5,
+        1.5
+      ],
+      [
+        "Chemo-radiation",
+        4.0,
+        9.0
+      ],
+      [
+        "Consolidation immunotherapy (up to 1 yr)",
+        6.0,
+        20.0
+      ],
+      [
+        "Follow-up scans (first year)",
+        0.4,
+        1.0
+      ]
+    ],
+    "IV": [
+      [
+        "Diagnosis & staging (biopsy, PET-CT, molecular tests)",
+        0.5,
+        1.5
+      ],
+      [
+        "Systemic therapy (targeted / immuno / chemo) \u2014 per year",
+        6.0,
+        25.0
+      ],
+      [
+        "Palliative & supportive care",
+        1.0,
+        4.0
+      ],
+      [
+        "Monitoring scans (per year)",
+        0.5,
+        1.5
+      ]
+    ]
+  },
+  "treatments": {
+    "adenocarcinoma": {
+      "first_step": "Molecular testing (EGFR, ALK, ROS1, KRAS, PD-L1) decides treatment.",
+      "examples": [
+        "EGFR inhibitors (tablets) e.g. osimertinib, erlotinib, gefitinib \u2013 if EGFR-mutated",
+        "ALK inhibitors (tablets) e.g. alectinib \u2013 if ALK-positive",
+        "Platinum + pemetrexed chemotherapy (injection)",
+        "Immunotherapy e.g. pembrolizumab (injection)"
+      ]
+    },
+    "squamous.cell.carcinoma": {
+      "first_step": "PD-L1 testing; EGFR/ALK drugs are usually not used for this type.",
+      "examples": [
+        "Platinum + gemcitabine / paclitaxel chemotherapy (injection)",
+        "Immunotherapy e.g. pembrolizumab, nivolumab (injection)",
+        "Radiotherapy / surgery depending on stage"
+      ]
+    },
+    "large.cell.carcinoma": {
+      "first_step": "Treated like other non-small-cell cancers; molecular + PD-L1 testing recommended.",
+      "examples": [
+        "Platinum-based chemotherapy (injection)",
+        "Immunotherapy (injection)",
+        "Targeted tablets only if a driver mutation is found"
+      ]
+    },
+    "normal": {
+      "first_step": "No cancer pattern detected on this scan.",
+      "examples": []
+    },
+    "benign": {
+      "first_step": "Pattern looks non-cancerous (e.g. benign nodule). Needs radiologist follow-up (repeat CT at intervals) \u2014 benign cannot be confirmed by AI alone.",
+      "examples": []
+    }
+  },
+  "specialist": {
+    "normal": "General physician / pulmonologist if symptoms persist",
+    "benign": "Pulmonologist (nodule follow-up)",
+    "default": "Thoracic oncologist / pulmonologist"
+  },
+  "diet_principles": {
+    "common": [
+      "Protein every meal (dal, eggs, fish, paneer, curd, lean meat)",
+      "Small frequent meals if appetite is low",
+      "Fruits & vegetables \u2013 5 portions/day",
+      "Fluids 2\u20132.5 L/day unless doctor restricts",
+      "No tobacco / alcohol; limit fried, processed & very salty food"
+    ],
+    "chemo/radiation": [
+      "Bland, soft foods when nauseous (khichdi, banana, curd rice, toast)",
+      "Ginger / lemon water for nausea",
+      "Wash fruit/veg well; avoid raw street food (infection risk)"
+    ],
+    "post_surgery": [
+      "Extra protein for wound healing",
+      "High-fibre + water to avoid constipation (pain medicines)",
+      "Light walking as advised by surgeon"
+    ]
+  }
+}

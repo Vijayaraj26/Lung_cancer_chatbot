@@ -1,0 +1,11 @@
+{
+  "test_images": 143,
+  "type_accuracy": 0.916083916083916,
+  "type_macro_f1": 0.8705326971772471,
+  "type_macro_f1_ci95": [
+    0.785806225859961,
+    0.9296903776940114
+  ],
+  "stage_accuracy": null,
+  "stage_macro_f1": null
+}

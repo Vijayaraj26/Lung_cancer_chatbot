@@ -1,0 +1,27 @@
+{
+  "architecture": "LungNet (EfficientNet-B0, 2 heads)",
+  "img_size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "types": [
+    "adenocarcinoma",
+    "benign",
+    "large.cell.carcinoma",
+    "normal",
+    "squamous.cell.carcinoma"
+  ],
+  "stages": [
+    "unknown"
+  ],
+  "use_clahe": true,
+  "n_types": 5,
+  "n_stages": 1
+}
